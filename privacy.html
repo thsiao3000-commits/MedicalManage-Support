@@ -140,7 +140,7 @@
 <div class="container">
 
     <section class="section">
-        <p class="effective-date">生效日期 / Effective Date：2026-05-06</p>
+        <p class="effective-date">生效日期 / Effective Date：2026-12-03</p>
         <p class="lang-switch">
             <a href="#zh">繁體中文</a> · <a href="#en">English</a>
         </p>
@@ -171,12 +171,13 @@
             <li>共享內容仍透過 Apple iCloud 在被邀請者之間傳遞，<strong>不經本 App 開發者的伺服器</strong>。</li>
         </ul>
 
-        <h3>4. 選用 AI 功能（自備 API Key）</h3>
+        <h3>4. 選用 AI 功能</h3>
+        <p>本 App 提供藥品包裝拍照辨識、藥品交互作用分析等選用功能。您可以在設定頁選擇以下任一種 AI 服務：</p>
         <ul>
-            <li>本 App 提供藥品包裝拍照辨識、藥品交互作用分析等選用功能，需要您<strong>自行向 OpenAI 或 Groq 申請 API Key 並填入設定頁</strong>。</li>
-            <li>啟用這些功能時，您的藥品照片或藥品名稱與用途會<strong>直接從您的裝置傳送至您指定的 AI 服務商</strong>（OpenAI 或 Groq），開發者不接觸這些資料。</li>
-            <li>上述資料的使用受 OpenAI 或 Groq 自身的隱私政策與服務條款規範。</li>
-            <li>不使用 AI 功能完全不影響本 App 主要功能。</li>
+            <li><strong>Apple Private Cloud Compute（私密雲端運算，App 內稱「Apple PCC」，不需要 API Key）</strong>：適用於 iOS 27 以上且支援 Apple Intelligence 的裝置，使用次數受 Apple 的每日額度限制。使用時，您的藥品照片或藥品名稱與用途會透過 iOS 系統<strong>直接從您的裝置傳送至 Apple 的 Private Cloud Compute</strong> 處理。依 Apple 的說明，在 Private Cloud Compute 中處理的資料不會儲存，也不會提供給 Apple 存取，僅用於完成您的要求；詳見 Apple 的《<a href="https://www.apple.com/legal/privacy/data/zh-tw/intelligence-engine/" target="_blank" rel="noopener">Apple Intelligence 與隱私權</a>》。</li>
+            <li><strong>OpenAI 或 Groq（自備 API Key）</strong>：需要您<strong>自行向 OpenAI 或 Groq 申請 API Key 並填入設定頁</strong>。使用時，您的藥品照片或藥品名稱與用途會<strong>直接從您的裝置傳送至您指定的 AI 服務商</strong>（OpenAI 或 Groq）；這些資料的使用受 OpenAI 或 Groq 自身的隱私政策與服務條款規範。</li>
+            <li>無論選擇哪一種，資料都是由您的裝置直接送出，<strong>開發者不接觸、也不保存這些資料</strong>。</li>
+            <li>只有在您主動使用 AI 功能時才會傳送資料；不使用 AI 功能完全不影響本 App 主要功能。</li>
         </ul>
 
         <h3>5. Apple Health（HealthKit）整合</h3>
@@ -236,12 +237,13 @@
             <li>Shared content is still transmitted via Apple iCloud between participants and <strong>does not pass through the developer's servers</strong>.</li>
         </ul>
 
-        <h3>4. Optional AI features (Bring-Your-Own API Key)</h3>
+        <h3>4. Optional AI features</h3>
+        <p>The App offers optional features for medication photo recognition and drug-interaction analysis. You can choose either of the following AI services in Settings:</p>
         <ul>
-            <li>The App offers optional features for medication photo recognition and drug-interaction analysis. These require you to <strong>obtain your own API key from OpenAI or Groq</strong> and enter it in Settings.</li>
-            <li>When you use these features, your medication photo or medication name and purpose are <strong>transmitted directly from your device to the AI provider</strong> (OpenAI or Groq) you selected. The developer does not see this data.</li>
-            <li>Use of such data is governed by OpenAI's or Groq's own privacy policies and terms of service.</li>
-            <li>Choosing not to use AI features has no effect on the App's primary functionality.</li>
+            <li><strong>Apple Private Cloud Compute (shown as "Apple PCC" in the App; no API key required)</strong>: Available on devices running iOS 27 or later that support Apple Intelligence, and subject to Apple's daily usage limits. When you use it, your medication photo or medication name and purpose are <strong>sent directly from your device to Apple's Private Cloud Compute</strong> through iOS. According to Apple, data processed in Private Cloud Compute is not stored or made accessible to Apple and is processed only to fulfill your request; see Apple's <a href="https://www.apple.com/legal/privacy/data/en/intelligence-engine/" target="_blank" rel="noopener">Apple Intelligence &amp; Privacy</a>.</li>
+            <li><strong>OpenAI or Groq (Bring-Your-Own API Key)</strong>: Requires you to <strong>obtain your own API key from OpenAI or Groq</strong> and enter it in Settings. When you use it, your medication photo or medication name and purpose are <strong>transmitted directly from your device to the AI provider</strong> (OpenAI or Groq) you selected. Use of such data is governed by OpenAI's or Groq's own privacy policies and terms of service.</li>
+            <li>In either case the data is sent directly from your device. <strong>The developer does not see or retain this data.</strong></li>
+            <li>Data is sent only when you actively use an AI feature. Choosing not to use AI features has no effect on the App's primary functionality.</li>
         </ul>
 
         <h3>5. Apple Health (HealthKit) integration</h3>
